@@ -3,6 +3,7 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
+        //new comment
         Scanner scanner = new Scanner(System.in);
         System.out.println("Добро пожаловать в \"24 часа Ле-Мана\"!");
 
